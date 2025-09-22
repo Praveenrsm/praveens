@@ -1,0 +1,36 @@
+Team Development for Sitecore (TDS),unicorn
+Sitecore content serilization(scs)
+Download TDS->Teamdevelopmentforsitecore.com(in visual studio extensions->manage extensions->install tds will be available)
+add project for tds by right click solution->sitecore TDS project->project.Items.Content.
+App_Config\Include->serilialize here
+right click tds project ->get sitecore items-> serilialize and deserialize here.
+Arrange, Act, Assert->test pattern
+sitecore dictionary
+
+two kind of rendering
+1.by @html.sitecore.rendering("/home/data");  @Html.Sitecore().rendering("guid");
+2.by  @Html.Sitecore().viewrendering("/views/banner");  @Html.Sitecore().Placeholder.controllerrendering("footer"."index");
+
+static and dynamic placeholder:
+1. @Html.Sitecore().Placeholder();
+2. @Html.Sitecore().dynamicPlaceholder(); ->very useful and must learn
+add rednering parameters-> usefull for styling.->very useful must learn.
+forms
+
+compatible rendering->data reused,display content in different ways,content auther can easily change the design without any code change(banner in different fonr sixe)
+sitecore.context.database,sitecore.content.item it retrive the current item 
+
+headless,xconnect,sitecore cli
+
+
+module.json->include specifies path and paths of the contree tree should be serilialized
+sitecore cli and vs project of scs will allow developers to easily move and share developer owned items across different environment
+sitecore.json file if miss module.json file the content relate to the item wi;l not serilialize
+scope- in json file will limit the serilialize like 1.
+sitecore serilialization plugin to install serilialize package
+if cd runs in container open container logs and check errors
+sitecore content registry will give container image for production and developer environment
+sitecore need docker-compose.yml and .env file needed
+sitecore.config,languagefallback.config ->if try for one language it not present given langauge wil present(setting->language language fallback field)also related page template enable fallback
+
+

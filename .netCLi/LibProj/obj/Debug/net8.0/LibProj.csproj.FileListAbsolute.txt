@@ -1,0 +1,11 @@
+D:\Learnings\Study\.netCLi\LibProj\bin\Debug\net8.0\LibProj.deps.json
+D:\Learnings\Study\.netCLi\LibProj\bin\Debug\net8.0\LibProj.dll
+D:\Learnings\Study\.netCLi\LibProj\bin\Debug\net8.0\LibProj.pdb
+D:\Learnings\Study\.netCLi\LibProj\obj\Debug\net8.0\LibProj.GeneratedMSBuildEditorConfig.editorconfig
+D:\Learnings\Study\.netCLi\LibProj\obj\Debug\net8.0\LibProj.AssemblyInfoInputs.cache
+D:\Learnings\Study\.netCLi\LibProj\obj\Debug\net8.0\LibProj.AssemblyInfo.cs
+D:\Learnings\Study\.netCLi\LibProj\obj\Debug\net8.0\LibProj.csproj.CoreCompileInputs.cache
+D:\Learnings\Study\.netCLi\LibProj\obj\Debug\net8.0\LibProj.dll
+D:\Learnings\Study\.netCLi\LibProj\obj\Debug\net8.0\refint\LibProj.dll
+D:\Learnings\Study\.netCLi\LibProj\obj\Debug\net8.0\LibProj.pdb
+D:\Learnings\Study\.netCLi\LibProj\obj\Debug\net8.0\ref\LibProj.dll

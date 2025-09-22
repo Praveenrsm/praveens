@@ -1,0 +1,6 @@
+docker running needed  tools:
+Windows 10 Professional or Enterprise version 1809 (2019 LTSC) or later
+Hyper-V
+Docker Desktop for Windows
+Docker Compose 
+Visual Studio and/or Visual Studio Code

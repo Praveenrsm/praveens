@@ -1,0 +1,37 @@
+distriminative ai(sort and give data) vs gen ai(magic box)
+
+gen ai ->pre-trained and fine tuning 
+
+Types 1.generative adversarial networks(GANS) (2 models)one generate content one juding contect to produce new data
+2.variational autoencoders-recreate and generate new data
+3.transformers->produce sequances by data
+4.diffusion models->refusing noisy starting until looks realistic
+
+advantage->innovation,creativity,efficiency
+augmented reality and virtual reality
+
+
+llm(can tell anything(complex neural network))->gtp,claude 3.5 sonnt,gemini
+llm->large(massive data) language->words,sentence model->instructions,algorithm
+training phase->1.data collection,preprocessing,model architecture,training
+inference phase->1.input processing,geerating output,sampling,postprocessing
+1,attention mechanism,embedding,transformers
+
+opensource(gpt-neo,bert),paid(gpt-4,microsoft azure openai service)
+
+
+gpt-4,bert,t5,cluade,llama,claude sonnet 3.5,openai4.0mini,gemini
+
+lang chain,rag.transformers(self attention),llm,
+tokenisation
+embedding
+cnn,lstr
+grook
+agetting
+
+openai,tally
+
+Quantum, AGI***
+
+
+secretkey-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

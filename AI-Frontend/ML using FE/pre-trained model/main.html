@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://unpkg.com/ml5@1/dist/ml5.min.js"></script>
+</head>
+<body>
+    <h1>Pre-Trained Model Project</h1>
+    <input type="file" id="fileInput">
+    <img  id="mainImg" width="500px">
+    <p id="message">Loading...</p>
+    <script>
+        let fileInput = document.getElementById('fileInput');
+        let mainImg = document.getElementById('mainImg');
+        let message = document.getElementById('message');
+
+        let model = ml5.imageClassifier('mobilenet', loadModel)
+
+        function loadImgFile(event) {
+            let imgFile = event.target.files[0];
+            let imageUrl = URL.createObjectURL(imgFile);            
+            mainImg.src = imageUrl;
+        }
+
+        function classifyImg() {
+            model.classify(mainImg, (results) => {
+                message.innerHTML = results[0].label;
+                console.log(results);
+            });
+        }
+
+        function loadModel() {
+            message.innerHTML = "Please load a image file"
+        }
+
+        fileInput.addEventListener('change', loadImgFile);
+        mainImg.addEventListener('load', classifyImg);
+    </script>
+</body>
+</html>

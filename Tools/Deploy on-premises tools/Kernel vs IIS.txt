@@ -1,0 +1,7 @@
+Kernel:
+It is lightweight and cross platform for only asp.net core 
+Type is out of process hosting which means can used with  iis or nginx
+
+IIS:
+It is windows service platform
+
